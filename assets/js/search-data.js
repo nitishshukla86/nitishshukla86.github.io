@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "Research on efficient multimodal inference, interpretable representations, generative inverse problems, and biometric security.",
+          description: "Efficient multimodal inference, multimodal learning and reasoning, and generative image decomposition for facial biometrics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
