@@ -17,15 +17,19 @@
   keywords={visual token pruning, multi-image VLMs, efficient inference, training-free}
 }
 
-@unpublished{shukla2026cora,
-  author    = {Shukla, Nitish and Bui, Nhat-Tan and Jandial, Surgan and Mallick, Saswat Subhajyoti and Ross, Arun},
-  title     = {CORA: Geometry- and Question-Aware Visual Token Reduction for Multi-View 3D Question Answering},
-  year      = {2026},
-  abbr      = {Under review},
-  note      = {Under review},
-  website   = {https://nitishshukla86.github.io/CORA/},
-  preview   = {cora_preview.jpg},
-  annotation = {Training-free reduction that decides which visual tokens to keep and when to remove them, using scene geometry and the question.},
+@article{shukla2026cora,
+  abbr={Under review},
+  title={CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs},
+  author={Shukla, Nitish and Bui, Nhat-Tan and Jandial, Surgan and Ross, Arun},
+  journal={arXiv preprint arXiv:2611.39210},
+  year={2026},
+  arxiv={2611.39210},
+  website={https://nitishshukla86.github.io/CORA/},
+  note={Under review},
+  preview={cora_preview.jpg},
+  abstract={CORA is a training-free method for multi-view 3D question answering that reduces the thousands of visual tokens a vision-language model receives from overlapping views. It compresses at three points: inside the vision encoder, where depth and camera poses remove repeated observations of the same surface; before the language model, where spatial coverage and representative selection fill the early context; and in later decoder layers, where question-to-visual attention selects the evidence to keep. The first two stages depend only on the scene and can be reused across questions. Across four backbones and three 3D benchmarks, CORA scores highest in 43 of 48 settings and, at 4--4.5% token budgets, retains 95.7% of full-token performance at matched FLOPs, versus 87.6% for the strongest baseline. With scene reuse it reduces time to first token by 3.58x, and it transfers to video question answering.},
+  selected={true},
+  bibtex_show={true},
   keywords={visual token reduction, multi-view 3D question answering, scene geometry, efficient inference}
 }
 
