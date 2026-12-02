@@ -59,19 +59,17 @@ robust visual intelligence systems.
 My current research focuses on three complementary directions:
 
 - **Efficient Multimodal Inference:** Developing training-free visual token compression and compute allocation
-  strategies for vision–language models, enabling scalable multi-image and multi-view reasoning with up to 16×
-  fewer visual tokens. Representative works include SIEVE [[arXiv](https://arxiv.org/abs/2611.00351)]
-  [[Project](https://nitishshukla86.github.io/SIEVE/)] and CORA [[arXiv](https://arxiv.org/abs/2611.39210)]
-  [[Project](https://nitishshukla86.github.io/CORA/)].
+  strategies for vision–language models, enabling scalable multi-image [[arXiv](https://arxiv.org/abs/2611.00351)]
+  and multi-view [[arXiv](https://arxiv.org/abs/2611.39210)] reasoning with up to 16× fewer visual tokens.
 - **Multimodal Learning and Reasoning:** Enhancing cross-image reasoning and visual discrimination capabilities
-  of multimodal large language models through hardness-aware preference optimization, representation learning,
-  and systematic analysis of their internal representations. Representative work: S2H-DPO (ACL 2026)
-  [[arXiv](https://arxiv.org/abs/2604.18512)].
+  of multimodal large language models through hardness-aware preference optimization
+  [[arXiv](https://arxiv.org/abs/2604.18512)], representation learning, and systematic analysis of their internal
+  representations.
 - **Generative Image Decomposition for Facial Biometrics:** Investigating the disentanglement and reconstruction
-  of constituent identity representations from composite facial imagery using diffusion models, adversarial
-  generative frameworks, and latent-space optimization, with applications to biometric security and image
-  forensics. Representative works: [IJCB 2024](https://arxiv.org/abs/2408.10993),
-  [ICIP 2025](https://arxiv.org/abs/2505.14527), and [IJCB 2025](https://arxiv.org/abs/2507.18566).
+  of constituent identity representations from composite facial imagery
+  [[arXiv](https://arxiv.org/abs/2408.10993)] using diffusion models [[arXiv](https://arxiv.org/abs/2505.14527)],
+  adversarial generative frameworks [[arXiv](https://arxiv.org/abs/2507.18566)], and latent-space optimization,
+  with applications to biometric security and image forensics.
 
 **Research Interests:** Vision–Language Models · Efficient Inference · Visual Token Compression · KV Cache
 Optimization · Multimodal Reasoning · Preference Optimization · Generative Modeling · Diffusion Models ·
