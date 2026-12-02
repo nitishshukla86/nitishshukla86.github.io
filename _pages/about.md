@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD Student, Computer Science · <a href="https://iprobe.cse.msu.edu/index.php">iPRoBe Lab</a>, Michigan State University
+subtitle: Ph.D. Student in Computer Science<br><a href="https://iprobe.cse.msu.edu/index.php">iPRoBe Lab</a> · Michigan State University<br><strong>Efficient Multimodal Intelligence · Vision–Language Models · Generative Image Decomposition</strong>
 
 profile:
   align: right
@@ -52,51 +52,41 @@ latest_posts:
 
 I am a Ph.D. student in Computer Science at Michigan State University, advised by
 [Prof. Arun Ross](https://engineering.msu.edu/faculty/Arun-Ross) in the
-[iPRoBe Lab](https://iprobe.cse.msu.edu/index.php). My research focuses on **efficient, interpretable,
-and reliable visual AI**, spanning multimodal learning, generative modeling, and biometric security.
+[iPRoBe Lab](https://iprobe.cse.msu.edu/index.php). My research lies at the intersection of computer vision,
+multimodal learning, and generative modeling, with an emphasis on developing computationally efficient and
+robust visual intelligence systems.
 
-A central question connects my work: **How can we use the information within pretrained models to make
-visual inference more efficient and dependable?** I investigate how models represent visual evidence,
-how that evidence can guide decisions under computational constraints, and how generative models can
-recover identity information from ambiguous images.
+My current research focuses on three complementary directions:
 
-My work on facial demorphing provides a concrete foundation for this research. A morphed face combines
-two identities into a single image; recovering the contributing identities requires more than producing
-visually plausible reconstructions. It requires models that preserve identity, generalize to unfamiliar
-faces and morphing methods, and are evaluated against meaningful biometric criteria. These challenges
-also motivate my broader work on multimodal representations and reliable inference.
+- **Efficient Multimodal Inference:** Developing training-free visual token compression and compute allocation
+  strategies for vision–language models, enabling scalable multi-image and multi-view reasoning with up to 16×
+  fewer visual tokens. Representative works include SIEVE [[arXiv](https://arxiv.org/abs/2611.00351)]
+  [[Project](https://nitishshukla86.github.io/SIEVE/)] and CORA [[arXiv](https://arxiv.org/abs/2611.39210)]
+  [[Project](https://nitishshukla86.github.io/CORA/)].
+- **Multimodal Learning and Reasoning:** Enhancing cross-image reasoning and visual discrimination capabilities
+  of multimodal large language models through hardness-aware preference optimization, representation learning,
+  and systematic analysis of their internal representations. Representative work: S2H-DPO (ACL 2026)
+  [[arXiv](https://arxiv.org/abs/2604.18512)].
+- **Generative Image Decomposition for Facial Biometrics:** Investigating the disentanglement and reconstruction
+  of constituent identity representations from composite facial imagery using diffusion models, adversarial
+  generative frameworks, and latent-space optimization, with applications to biometric security and image
+  forensics. Representative works: [IJCB 2024](https://arxiv.org/abs/2408.10993),
+  [ICIP 2025](https://arxiv.org/abs/2505.14527), and [IJCB 2025](https://arxiv.org/abs/2507.18566).
 
-#### Research directions
+**Research Interests:** Vision–Language Models · Efficient Inference · Visual Token Compression · KV Cache
+Optimization · Multimodal Reasoning · Preference Optimization · Generative Modeling · Diffusion Models ·
+Facial Biometrics · Image Forensics
 
-- **Efficient multimodal inference:** selecting visual evidence across images and model layers to support
-  reasoning within an explicit computational budget.
-- **Multimodal representation analysis:** studying intermediate model representations for interpretable
-  detection and attribute-specific image retrieval.
-- **Generative inverse problems:** developing diffusion models, GANs, and latent optimization methods to
-  recover constituent identities from a single morphed face.
-- **Trustworthy visual AI:** investigating adversarial robustness, morphing attack detection, and
-  evaluation protocols that distinguish identity recovery from reconstruction shortcuts.
+#### Selected Highlights
 
-Read more about the questions and methods on my [research]({{ '/research/' | relative_url }}) page,
-explore individual [projects]({{ '/projects/' | relative_url }}), or see my
-[publications]({{ '/publications/' | relative_url }}).
+- **ACL 2026 (Findings):** S2H-DPO — Hardness-Aware Preference Optimization for Vision–Language Models
+  [[arXiv](https://arxiv.org/abs/2604.18512)].
+- **IAPR Best Biometrics Student Paper Award, IJCB 2025:** Facial Demorphing from a Single Morph Using a Latent
+  Conditional GAN [[arXiv](https://arxiv.org/abs/2507.18566)].
+- **Adobe Research:** Research Internships, 2025 and 2026.
 
-#### Research highlights
+Prior to joining Michigan State University, I received an M.Sc. in Computer Science from the
+[Chennai Mathematical Institute (CMI)](https://www.cmi.ac.in/) and an M.Sc. in Mathematics from the
+[Indian Institute of Technology (IIT) Guwahati](https://www.iitg.ac.in/).
 
-- **ACL 2026:** S2H-DPO, a hardness-aware preference optimization framework for vision–language models.
-- **IAPR Best Biometrics Student Paper Award, IJCB 2025:** facial demorphing from a single morph using a latent conditional GAN.
-- **Adobe Research internships, 2025 and 2026:** research on attribute-specific image retrieval and robust enterprise Text-to-SQL.
-
-#### Background
-
-My training in mathematics and computer science informs my approach to representation learning and
-model evaluation. Before joining MSU, I earned an M.Sc. in Computer Science from
-[Chennai Mathematical Institute](https://www.cmi.ac.in) and an M.Sc. in Mathematics from
-[IIT Guwahati](https://www.iitg.ac.in). At CMI, I worked with
-[Prof. K. V. Subramanyam](https://www.cmi.ac.in/~kv/) and
-[Prof. Madhavan Mukund](https://www.cmi.ac.in/~madhavan/) on robustness properties induced by prototypes
-in deep neural networks.
-
-Outside research, I enjoy cooking, films, video games, and hiking, especially in snowy mountain landscapes.
-I share some of my cooking on [Instagram](https://www.instagram.com/_the_doctor_chef_/).
-For research discussions and collaboration, please [contact me](mailto:shuklan3@msu.edu).
+Outside academia, I enjoy [cooking](https://www.instagram.com/_the_doctor_chef_/), cinema, gaming, and hiking.
