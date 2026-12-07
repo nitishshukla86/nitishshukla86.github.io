@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Ph.D. Student in Computer Science<br><a href="https://iprobe.cse.msu.edu/index.php">iPRoBe Lab</a> · Michigan State University<br><strong>Efficient Multimodal Intelligence · Vision–Language Models · Generative Image Decomposition</strong>
+subtitle: Ph.D. Student in Computer Science<br><a href="https://iprobe.cse.msu.edu/index.php">iPRoBe Lab</a> · Michigan State University
 
 profile:
   align: right
