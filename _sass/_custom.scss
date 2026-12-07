@@ -432,3 +432,18 @@ body {
     margin-left: 2.25rem;
   }
 }
+
+a.research-link {
+  color: #0057b8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  white-space: nowrap;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
+
+html[data-theme="dark"] a.research-link {
+  color: #80baff;
+}

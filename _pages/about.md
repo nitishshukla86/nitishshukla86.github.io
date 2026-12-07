@@ -58,15 +58,15 @@ in vision–language models. My research also includes image decomposition, part
 My current research focuses are:
 
 - **Efficient Multimodal Inference:** Developing training-free visual token compression and compute allocation
-  strategies for vision–language models, enabling scalable multi-image [[link ↗](https://arxiv.org/abs/2611.00351)]
-  and multi-view [[link ↗](https://arxiv.org/abs/2611.39210)] reasoning with up to 16× fewer visual tokens.
+  strategies for vision–language models, enabling scalable multi-image <a class="research-link" href="https://arxiv.org/abs/2611.00351">[link ↗]</a>
+  and multi-view <a class="research-link" href="https://arxiv.org/abs/2611.39210">[link ↗]</a> reasoning with up to 16× fewer visual tokens.
 - **Multimodal Learning and Reasoning:** Enhancing cross-image reasoning and visual discrimination capabilities
   of multimodal large language models through hardness-aware preference optimization
-  [[link ↗](https://arxiv.org/abs/2604.18512)], representation learning, and systematic analysis of their internal
+  <a class="research-link" href="https://arxiv.org/abs/2604.18512">[link ↗]</a>, representation learning, and systematic analysis of their internal
   representations.
 - **Image Decomposition for Facial Demorphing:** Reconstructing two source face images from a single facial morph
-  [[link ↗](https://arxiv.org/abs/2408.10993)] using diffusion models [[link ↗](https://arxiv.org/abs/2505.14527)],
-  generative adversarial networks [[link ↗](https://arxiv.org/abs/2507.18566)], and latent-space optimization.
+  <a class="research-link" href="https://arxiv.org/abs/2408.10993">[link ↗]</a> using diffusion models <a class="research-link" href="https://arxiv.org/abs/2505.14527">[link ↗]</a>,
+  generative adversarial networks <a class="research-link" href="https://arxiv.org/abs/2507.18566">[link ↗]</a>, and latent-space optimization.
 
 **Research Interests:** Vision–Language Models · Efficient Inference · Visual Token Compression · KV Cache
 Optimization · Multimodal Reasoning · Preference Optimization · Generative Modeling · Diffusion Models ·
