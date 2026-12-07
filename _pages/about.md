@@ -74,7 +74,7 @@ Facial Biometrics · Image Forensics
 
 #### Selected Highlights
 
-- **ACL 2026 (Findings):** S2H-DPO — Hardness-Aware Preference Optimization for Vision–Language Models
+- **ACL 2026:** S2H-DPO — Hardness-Aware Preference Optimization for Vision–Language Models
   [[arXiv](https://arxiv.org/abs/2604.18512)].
 - **IAPR Best Biometrics Student Paper Award, IJCB 2025:** Facial Demorphing from a Single Morph Using a Latent
   Conditional GAN [[arXiv](https://arxiv.org/abs/2507.18566)].
