@@ -55,20 +55,18 @@ I am a Ph.D. student in Computer Science at Michigan State University, where I�
 [iPRoBe Lab](https://iprobe.cse.msu.edu/index.php). I work on efficient inference and cross-image reasoning
 in vision–language models. My research also includes image decomposition, particularly for facial demorphing.
 
-My current research focuses on three complementary directions:
+My current research focuses are:
 
 - **Efficient Multimodal Inference:** Developing training-free visual token compression and compute allocation
-  strategies for vision–language models, enabling scalable multi-image [[arXiv](https://arxiv.org/abs/2611.00351)]
-  and multi-view [[arXiv](https://arxiv.org/abs/2611.39210)] reasoning with up to 16× fewer visual tokens.
+  strategies for vision–language models, enabling scalable multi-image [[link ↗](https://arxiv.org/abs/2611.00351)]
+  and multi-view [[link ↗](https://arxiv.org/abs/2611.39210)] reasoning with up to 16× fewer visual tokens.
 - **Multimodal Learning and Reasoning:** Enhancing cross-image reasoning and visual discrimination capabilities
   of multimodal large language models through hardness-aware preference optimization
-  [[arXiv](https://arxiv.org/abs/2604.18512)], representation learning, and systematic analysis of their internal
+  [[link ↗](https://arxiv.org/abs/2604.18512)], representation learning, and systematic analysis of their internal
   representations.
-- **Generative Image Decomposition for Facial Biometrics:** Investigating the disentanglement and reconstruction
-  of constituent identity representations from composite facial imagery
-  [[arXiv](https://arxiv.org/abs/2408.10993)] using diffusion models [[arXiv](https://arxiv.org/abs/2505.14527)],
-  adversarial generative frameworks [[arXiv](https://arxiv.org/abs/2507.18566)], and latent-space optimization,
-  with applications to biometric security and image forensics.
+- **Image Decomposition for Facial Demorphing:** Reconstructing two source face images from a single facial morph
+  [[link ↗](https://arxiv.org/abs/2408.10993)] using diffusion models [[link ↗](https://arxiv.org/abs/2505.14527)],
+  generative adversarial networks [[link ↗](https://arxiv.org/abs/2507.18566)], and latent-space optimization.
 
 **Research Interests:** Vision–Language Models · Efficient Inference · Visual Token Compression · KV Cache
 Optimization · Multimodal Reasoning · Preference Optimization · Generative Modeling · Diffusion Models ·
