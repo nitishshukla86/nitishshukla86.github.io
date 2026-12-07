@@ -75,9 +75,9 @@ Facial Biometrics · Image Forensics
 #### Selected Highlights
 
 - **ACL 2026:** S2H-DPO — Hardness-Aware Preference Optimization for Vision–Language Models
-  [[arXiv](https://arxiv.org/abs/2604.18512)].
+  <a class="research-link" href="https://arxiv.org/abs/2604.18512">[link ↗]</a>.
 - **IAPR Best Biometrics Student Paper Award, IJCB 2025:** Facial Demorphing from a Single Morph Using a Latent
-  Conditional GAN [[arXiv](https://arxiv.org/abs/2507.18566)].
+  Conditional GAN <a class="research-link" href="https://arxiv.org/abs/2507.18566">[link ↗]</a>.
 - **Adobe Research:** Research Internships, 2025 and 2026.
 
 Prior to joining Michigan State University, I received an M.Sc. in Computer Science from the
