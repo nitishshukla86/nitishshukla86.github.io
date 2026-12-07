@@ -50,11 +50,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Computer Science at Michigan State University, advised by
+I am a Ph.D. student in Computer Science at Michigan State University, where I’m advised by
 [Prof. Arun Ross](https://engineering.msu.edu/faculty/Arun-Ross) in the
-[iPRoBe Lab](https://iprobe.cse.msu.edu/index.php). My research lies at the intersection of computer vision,
-multimodal learning, and generative modeling, with an emphasis on developing computationally efficient and
-robust visual intelligence systems.
+[iPRoBe Lab](https://iprobe.cse.msu.edu/index.php). I work on efficient inference and cross-image reasoning
+in vision–language models. My research also includes image decomposition, particularly for facial demorphing.
 
 My current research focuses on three complementary directions:
 
